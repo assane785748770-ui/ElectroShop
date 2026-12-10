@@ -54,7 +54,7 @@
             align-items: center;
             background-color: black;
             color: white;
-            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-family: arial;
             font-size: 18px;
             border-radius: 20px;
             cursor: pointer;
@@ -65,13 +65,16 @@
             background-color: white;
             color: black;
             border-radius: 20px;
-            box-shadow: 0 2px 2px rgb(255, 255, 255, 0.5);
+            /* box-shadow: 0 2px 2px rgb(255, 255, 255, 0.5); */
+            box-shadow:
+                0 4px 6px -1px rgb(0 0 0 / 0.1),
+                0 2px 4px -2px rgb(0 0 0 / 0.1);
             display: flex;
             justify-content: center;
             align-items: center;
             padding: 10px 30px;
             text-decoration: none;
-            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-family: arial;
             font-size: 18px;
 
         }
@@ -137,11 +140,11 @@
 
         }
 
-        .carte h3{
+        .carte h3 {
             font-size: 18px;
         }
 
-        .carte span{
+        .carte span {
             font-size: 16px;
         }
 
@@ -154,6 +157,79 @@
 
 
         /* Section Produits Fallou */
+        .section-produit {
+            margin: auto;
+            width: 90%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .content-produit {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+
+        }
+
+        .carte-produit {
+            width: 28%;
+            background-color: #fff;
+            border: 1px solid white;
+            padding: 5px 10px;
+            box-shadow: 0 8px 20px -4px rgb(0 0 0 / 0.15);
+            padding: 10px 16px;
+            border-radius: 20px;
+        }
+
+        .contain-img {
+            width: 100%;
+            height: 150px;
+            position: relative;
+        }
+
+        .contain-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+        }
+
+        .contain-img div {
+            background-color: #fff;
+            color: black;
+            position: absolute;
+            top: 10px;
+            left: 8px;
+            padding: 4px 8px;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .carte-produit h3 {
+            font-size: 20px;
+        }
+
+        .carte-produit h3 span {
+            font-size: 17px;
+        }
+
+        .contain-prix {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .contain-prix a {
+            background-color: black;
+            color: #fff;
+            border-radius: 20px;
+            padding: 8px 20px;
+            text-decoration: none;
+        }
 
         /* Section Produits Fallou */
 
@@ -175,7 +251,7 @@
 
     </header>
     <!-- section acceuil Fallou -->
-    <section id="hero" class="section-hero">
+    <section id="acceuil" class="section-hero">
         <div class="content-hero">
             <h1 class="titre-hero">Equipez votre maison avec un électroménager moderne.</h1>
             <p class="paragraphe">Découvrez une sélection de produits essentiels: réfrigérateurs, machine à laver,
@@ -222,8 +298,91 @@
     </section>
 
     <!-- Section Produits Fallou -->
-    <section>
+    <section id="produit" class="section-produit">
+        <h1> Produits populaires <br>
+            <span>Une sélection "best-sellers" avec images. Tu peux modifier les prix et titres comme tu veux.</span>
+        </h1>
 
+        <div class="content-produit">
+            <div class="carte-produit">
+                <div class="contain-img">
+                    <img src="/ElectroShop/IMAGES/refrigerateur.jpg" alt="Image produit">
+                    <div>Best seller</div>
+                </div>
+                <h3>réfrigérateurs 2portes - 260L <br>
+                    <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
+                </h3>
+                <div class="contain-prix">
+                    <h3>249 000 FCFA</h3>
+                    <a href="#">Ajouter</a>
+                </div>
+            </div>
+            <div class="carte-produit">
+                <div class="contain-img">
+                    <img src="/ElectroShop/IMAGES/machinelaver.jpg" alt="Image produit">
+                    <div>Économie</div>
+                </div>
+                <h3>Machine à laver - 8kg <br>
+                    <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
+                </h3>
+                <div class="contain-prix">
+                    <h3>150 000 FCFA</h3>
+                    <a href="#">Ajouter</a>
+                </div>
+            </div>
+            <div class="carte-produit">
+                <div class="contain-img">
+                    <img src="/ElectroShop/IMAGES/microonde.jpg" alt="Image produit">
+                    <div>Promo</div>
+                </div>
+                <h3>Micro-ondes - 25L <br>
+                    <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
+                </h3>
+                <div class="contain-prix">
+                    <h3>75 000 FCFA</h3>
+                    <a href="#">Ajouter</a>
+                </div>
+            </div>
+            <div class="carte-produit">
+                <div class="contain-img">
+                    <img src="/ElectroShop/IMAGES/blender.jpg" alt="Image produit">
+                    <div>Nouveau</div>
+                </div>
+                <h3>Blender - 600W <br>
+                    <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
+                </h3>
+                <div class="contain-prix">
+                    <h3>19 500 FCFA</h3>
+                    <a href="#">Ajouter</a>
+                </div>
+            </div>
+            <div class="carte-produit">
+                <div class="contain-img">
+                    <img src="/ElectroShop/IMAGES/aspirateur.jpg" alt="Image produit">
+                    <div>Top mode</div>
+                </div>
+                <h3>Aspirateur compact <br>
+                    <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
+                </h3>
+                <div class="contain-prix">
+                    <h3>40 000 FCFA</h3>
+                    <a href="#">Ajouter</a>
+                </div>
+            </div>
+            <div class="carte-produit">
+                <div class="contain-img">
+                    <img src="/ElectroShop/IMAGES/bouilloire.jpg" alt="Image produit">
+                    <div>Offre</div>
+                </div>
+                <h3>Bouilloire - 1,7L <br>
+                    <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
+                </h3>
+                <div class="contain-prix">
+                    <h3>10 000 FCFA</h3>
+                    <a href="#">Ajouter</a>
+                </div>
+            </div>
+        </div>
     </section>
 
     <!-- Section Pourquoi Acheter chez nous Assane -->
