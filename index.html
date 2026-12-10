@@ -10,10 +10,12 @@
 
         html{
             scroll-behavior: smooth;
+            scroll-padding-top: 90px;
         }
 
         body{
             overflow-x: hidden;
+            background-color: rgba(223, 223, 247, 0.3);
         }
         
 
@@ -62,6 +64,8 @@
             display: flex;
             align-items: center;
             gap: 25px;
+            font-size: 20px;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 
         }
 
@@ -81,9 +85,11 @@
             border: 2px solid;
             background-color: black;
             height: 45px;
-            width: 100px;
+            width: 100%;
             border-radius: 15px;
             color: white;
+            font-size: 16px;
+            font-family: Arial, Helvetica, sans-serif;
         }
 
 
@@ -231,10 +237,49 @@
         /*  Section Aceuil Fallou */
 
 
-        /* Section Categorie Assane */
 
         /* Section Categorie Assane */
+        .section-categorie{
+            display: flex;
+            flex-direction: column;
+            margin: auto;
+            width: 80%;
+        }
+        .content-categorie{
+            display: flex;
+            justify-content: space-between;
 
+        }
+        .cat{
+            width: 22%;
+            padding: 10px 12px;
+            background-color: white;
+            box-shadow: 0 8px 20px -4px rgb(0 0 0 / 0.15);
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .cat img{
+            width: 100%;
+            height: 150px;
+            border-radius: 20px;
+            object-fit: cover;
+        }
+        .cat div{
+           width: 30%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(230, 229, 229);
+            border-radius: 20px;
+            padding: 4px;
+
+        }
+        .cat h3{
+            font-size: 20px;
+        }
+        /* Section Categorie Assane */
 
         /* Section Produits Fallou */
         .section-produit {
@@ -336,7 +381,7 @@
             </div>
         </div>
         <div class="menu">
-            <a href="#accueil">Acceuil</a>
+            <a href="#acceuil">Acceuil</a>
             <a href="#categorie">Categorie</a>
             <a href="#produit">Produits</a>
             <a href="#contact">Contact</a>
@@ -387,7 +432,45 @@
     </section>
 
     <!-- Section Categorie Assane -->
-    <section>
+    <section id="categorie" class="section-categorie">
+       <h1> Categories <br>
+            <span>Choisissez rapidement ce dont vous avez besoin. Produit pensez pour le confort et l'efficacite</span>
+        </h1> 
+       <div class="content-categorie">
+
+        <div class="cat">
+            <img src="/IMAGES/micro-onde.png" alt="micro-onde">
+            <div >Froid</div>
+            <h3>
+                Micro-ondes & Mixeurs <br> 
+                <span>Pour cuisiner vite et bien</span>
+            </h3>
+        </div>
+        <div class="cat">
+            <img src="/IMAGES/micro-onde.png" alt="micro-onde">
+            <div >Froid</div>
+            <h3>
+                Micro-ondes & Mixeurs <br> 
+                <span>Pour cuisiner vite et bien</span>
+            </h3>
+        </div>
+        <div class="cat">
+            <img src="/IMAGES/micro-onde.png" alt="micro-onde">
+            <div >Froid</div>
+            <h3>
+                Micro-ondes & Mixeurs <br> 
+                <span>Pour cuisiner vite et bien</span>
+            </h3>
+        </div>
+        <div class="cat">
+            <img src="/IMAGES/micro-onde.png" alt="micro-onde">
+            <div >Froid</div>
+            <h3>
+                Micro-ondes & Mixeurs <br> 
+                <span>Pour cuisiner vite et bien</span>
+            </h3>
+        </div>
+       </div> 
 
     </section>
 
@@ -396,7 +479,6 @@
         <h1> Produits populaires <br>
             <span>Une sélection "best-sellers" avec images. Tu peux modifier les prix et titres comme tu veux.</span>
         </h1>
-
         <div class="content-produit">
             <div class="carte-produit">
                 <div class="contain-img">
