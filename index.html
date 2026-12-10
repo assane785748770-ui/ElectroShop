@@ -1,69 +1,241 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ElectroShop</title>
     <style>
-       /* header Assane */ 
-       
-       /* header Assane */ 
+        /* header Assane */
+
+        /* header Assane */
 
 
-       /*  Section Aceuil Fallou */ 
+        /*  Section Aceuil Fallou */
+        /* Section hero */
 
-       /*  Section Aceuil Fallou */ 
+        .section-hero {
+            overflow-x: hidden;
+            width: 90%;
+            background-color: rgba(213, 213, 255, 0.3);
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 40px 100px;
+        }
+
+        .content-hero {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            width: 50%;
+        }
+
+        .titre-hero {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 40px;
+        }
+
+        .paragraphe {
+            font-size: 18px;
+            color: rgb(88, 88, 88);
+            margin-top: -3px;
+        }
+
+        .content-btn {
+            display: flex;
+            gap: 20px;
+        }
+
+        .btn1 {
+            padding: 10px 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: black;
+            color: white;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .btn2 {
+            background-color: white;
+            color: black;
+            border-radius: 20px;
+            box-shadow: 0 2px 2px rgb(255, 255, 255, 0.5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px 30px;
+            text-decoration: none;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 18px;
+
+        }
+
+        /* Partie image hero */
+
+        .content-img {
+            width: 35%;
+            display: flex;
+            flex-direction: column;
+            /* gap: 10px; */
+            background-color: #fff;
+            box-shadow: 0 0 2px rgb(239, 239, 251);
+            padding: 10px;
+            border-radius: 20px;
+
+        }
+
+        .badge {
+            width: 35%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: black;
+            color: white;
+            border-radius: 30px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 18px;
+            padding: 8px 20px;
+        }
+
+        .img-hero {
+            margin-top: 10px;
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        h3 {
+            font-size: 24px;
+        }
+
+        span {
+            font-weight: 400;
+            font-size: 18px;
+            color: rgb(88, 88, 88);
+        }
+
+        .contain-carte {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .carte {
+            padding: 0 8px;
+            width: 45%;
+            background-color: rgba(235, 235, 255, 0.3);
+            border-radius: 10px;
+            border: 1px solid rgba(213, 213, 255, 0.3);
+
+        }
+
+        .carte h3{
+            font-size: 18px;
+        }
+
+        .carte span{
+            font-size: 16px;
+        }
+
+        /*  Section Aceuil Fallou */
 
 
-       /* Section Categorie Assane */ 
+        /* Section Categorie Assane */
 
-       /* Section Categorie Assane */ 
-
-
-       /* Section Produits Fallou */ 
-
-       /* Section Produits Fallou */ 
+        /* Section Categorie Assane */
 
 
-       /*Section Pourquoi Acheter chez nous Assane */ 
+        /* Section Produits Fallou */
 
-       /* Section Pourquoi Acheter chez nous Assane */ 
-       
+        /* Section Produits Fallou */
 
-       /*Section contact Assane */ 
 
-       /* Section contact Assane */ 
+        /*Section Pourquoi Acheter chez nous Assane */
+
+        /* Section Pourquoi Acheter chez nous Assane */
+
+
+        /*Section contact Assane */
+
+        /* Section contact Assane */
     </style>
 </head>
+
 <body>
     <!-- header Assane -->
     <header>
 
     </header>
     <!-- section acceuil Fallou -->
-     <section>
+    <section id="hero" class="section-hero">
+        <div class="content-hero">
+            <h1 class="titre-hero">Equipez votre maison avec un électroménager moderne.</h1>
+            <p class="paragraphe">Découvrez une sélection de produits essentiels: réfrigérateurs, machine à laver,
+                micro-ondes, aspirateurs et petits appareils - au meilleur rapport qualité/prix.</p>
+            <div class="content-btn">
+                <a href="#produit" class="btn1">Acheter maintenant</a>
+                <a href="#categorie" class="btn2">Explorer les Catégories</a>
+            </div>
+        </div>
+        <div class="content-img">
+            <div class="badge">Promo de la semaine</div>
+            <img src="/ElectroShop/IMAGES/image section hero.jpeg" alt="Image secton hero" class="img-hero">
+            <h3>Pack cuisine essentiel <br>
+                <span>micro-ondes + blender + bouilloires - parfait pour démarrer ou équiper un studio</span>
+            </h3>
+            <div class="contain-carte">
+                <div class="carte">
+                    <h3>-20% <br>
+                        <span>Sur le pack</span>
+                    </h3>
+                </div>
+                <div class="carte">
+                    <h3>48h <br>
+                        <span>Livraison rapide</span>
+                    </h3>
+                </div>
+                <div class="carte">
+                    <h3>1 an <br>
+                        <span>Garantie</span>
+                    </h3>
+                </div>
+                <div class="carte">
+                    <h3>Support <br>
+                        <span>7j/7</span>
+                    </h3>
+                </div>
+            </div>
+        </div>
+    </section>
 
-     </section>
+    <!-- Section Categorie Assane -->
+    <section>
 
-     <!-- Section Categorie Assane -->
-      <section>
+    </section>
 
-      </section>
+    <!-- Section Produits Fallou -->
+    <section>
 
-      <!-- Section Produits Fallou -->
-      <section>
-        
-      </section>
+    </section>
 
-      <!-- Section Pourquoi Acheter chez nous Assane -->
-      <section>
-        
-      </section>
+    <!-- Section Pourquoi Acheter chez nous Assane -->
+    <section>
 
-      <!-- Section contact Assane -->
-      <section>
-        
-      </section>
+    </section>
+
+    <!-- Section contact Assane -->
+    <section>
+
+    </section>
 
 </body>
+
 </html>
