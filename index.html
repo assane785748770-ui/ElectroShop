@@ -6,6 +6,61 @@
     <title>ElectroShop</title>
     <style>
        /* header Assane */ 
+       header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 6px 3px rgb(237, 237, 245);
+        padding:15px;
+       }
+       .contprofil{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+       }
+       .electro{
+        display: flex;
+        flex-direction: column;
+        line-height: 5px;
+        margin-top: -20px;
+       }
+       .profil{
+        border: 2px solid ;
+        width: 50px;
+        height: 50px;
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: black;
+        color: white;
+        font-size: 20px; 
+       }
+        .menu{
+            display: flex;
+            align-items: center;
+            gap: 25px;
+
+        }
+        .span{
+            font-size: 15px;
+            color: gray;
+            
+        }
+        a{
+            text-decoration: none;
+            color: black;
+
+        }
+        .btn{
+            border: 2px solid ;
+            background-color: black;
+            height: 45px;
+            width: 100px;            
+            border-radius: 15px;
+            color: white;
+        }
+
        
        /* header Assane */ 
 
@@ -38,6 +93,20 @@
 <body>
     <!-- header Assane -->
     <header>
+       <div class="contprofil">
+         <div class="profil">ES</div>
+        <div class="electro">
+            <h3>ElectroShop</h3>
+             <span class="span">Electromenager fiable & accessible</span>
+        </div>
+       </div>
+        <div class="menu">
+            <a href="">Acceuil</a>
+            <a href="">Categorie</a>
+            <a href="">Produits</a>
+            <a href="">Contact</a>
+            <a href=""><button class="btn">Voir les offres</button></a>
+        </div>
 
     </header>
     <!-- section acceuil Fallou -->
