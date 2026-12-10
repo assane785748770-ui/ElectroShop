@@ -365,6 +365,71 @@
 
 
         /*Section contact Assane */
+        .section-contact{
+           display: flex;
+            flex-direction: column;
+            margin: auto;
+            width: 80%; 
+            margin-top: 50px;
+           
+        }
+        .content-contact{
+            display: flex;
+            justify-content: space-between;
+
+        }
+        .infos{
+            width: 47%;
+            border-radius: 20px;
+            background-color: white;
+            padding: 0 15px;
+
+        }
+        .btns{
+            border: 2px solid;
+            background-color: black;
+            height: 45px;
+            width: 30%;
+            border-radius: 15px;
+            color: white;
+            font-size: 16px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .formulaire{
+            width: 47%;
+            border-radius: 20px;
+            background-color: white;
+            display: flex;
+            gap: 15px;
+            flex-direction: column;
+            padding: 0px 15px;
+            
+
+        }
+        .formu{
+            border: 2px solid;
+            width: 95%;
+            height: 40px;
+            border-radius: 10px;
+
+
+        }
+        .message{
+            border: 2px solid;
+            width: 95%;
+            height: 150px;
+            border-radius: 15px;
+            padding: 10px;
+            text-align: left;
+        }
+        .Envoyer{
+            border: 2px solid;
+            width: 95%;
+            height: 40px;
+            border-radius: 10px;
+            background-color: black;
+            color: white;
+        }
 
         /* Section contact Assane */
     </style>
@@ -567,8 +632,33 @@
     </section>
 
     <!-- Section contact Assane -->
-    <section>
+    <section id="contact" class="section-contact"> 
+        <h1> Contact <br>
+            <span>Demander un devis. Une disponiblite ou des infos de livraison</span>
+        </h1>
+        <div class="content-contact">
+            <div class="infos">
+                <h3>Nos informations</h3>
+                <span>📍Dakar , Senegal</span>
+                <br>
+                <span>📞+221 77 000 00 00 </span>
+                <br>
+                <span>📧 contact@electroshop.sn</span>
+                <br><br>
+                <p>Horraires: Lun-Sam  , 9h-19h . Reponse rapide via WhatsApp. </p>
+                <a href="#produit"><button class="btns">Voir les produits</button></a>
 
+
+            </div>
+            <div class="formulaire">
+                <h3>Envoyer un message</h3>
+                    <input class="formu" type="text" placeholder="Votre Nom">
+                    <input class="formu" type="text" placeholder="Telephone">
+                    <input class="formu" type="text" placeholder="Email">
+                    <textarea class="message" type="text" placeholder="Votre Message"></textarea>
+                    <button class="Envoyer">Envoyer</button>
+            </div>
+        </div>
     </section>
 
 </body>
