@@ -31,17 +31,19 @@ gitGraph
     checkout develop
     commit id: "Squelette du site"
     checkout main
-    merge develop id: "Squelette sur main"
+    merge develop
     checkout develop
     branch fallou
+    checkout fallou
+    commit id: "Travail de Fallou"
     checkout develop
     branch assane
     checkout assane
     commit id: "Ajout section header"
     checkout develop
-    merge assane id: "PR header"
+    merge assane
     checkout fallou
-    merge develop id: "git pull origin develop"
+    merge develop
 ```
 
 ---
