@@ -4,20 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
     <title>ElectroShop</title>
     <style>
-        
-
-        html{
+        html {
             scroll-behavior: smooth;
             scroll-padding-top: 90px;
         }
 
-        body{
+        body {
             overflow-x: hidden;
             background-color: rgba(223, 223, 247, 0.3);
         }
-        
+
 
         /* header Assane */
         header {
@@ -65,7 +66,7 @@
             align-items: center;
             gap: 25px;
             font-size: 20px;
-            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 
         }
 
@@ -94,6 +95,12 @@
 
 
         /* header Assane */
+
+        main{
+            display: flex;
+            flex-direction: column;
+            gap: 50px;
+        }
 
 
         /*  Section Aceuil Fallou */
@@ -201,7 +208,11 @@
         }
 
         h3 {
-            font-size: 24px;
+            font-size: 20px;
+        }
+
+        h1 {
+            font-size: 26px;
         }
 
         span {
@@ -239,18 +250,20 @@
 
 
         /* Section Categorie Assane */
-        .section-categorie{
+        .section-categorie {
             display: flex;
             flex-direction: column;
             margin: auto;
             width: 80%;
         }
-        .content-categorie{
+
+        .content-categorie {
             display: flex;
             justify-content: space-between;
 
         }
-        .cat{
+
+        .cat {
             width: 22%;
             padding: 10px 12px;
             background-color: white;
@@ -260,14 +273,16 @@
             flex-direction: column;
             gap: 10px;
         }
-        .cat img{
+
+        .cat img {
             width: 100%;
             height: 150px;
             border-radius: 20px;
             object-fit: cover;
         }
-        .cat div{
-           width: 30%;
+
+        .cat div {
+            width: 30%;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -276,9 +291,11 @@
             padding: 4px;
 
         }
-        .cat h3{
+
+        .cat h3 {
             font-size: 20px;
         }
+
         /* Section Categorie Assane */
 
         /* Section Produits Fallou */
@@ -359,33 +376,69 @@
         /* Section Produits Fallou */
 
 
-        /*Section Pourquoi Acheter chez nous Assane */
+        /*Section Pourquoi Acheter chez nous Fallou */
+        .section-avantage {
+            margin: auto;
+            width: 80%;
+            display: flex;
+            flex-direction: column;
+        }
 
-        /* Section Pourquoi Acheter chez nous Assane */
+        .contain-avantage {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .avantage {
+            width: 27%;
+            display: flex;
+            flex-direction: column;
+            background-color: #fff;
+            box-shadow: 0 8px 20px -4px rgb(0 0 0 / 0.15);
+            border-radius: 16px;
+            padding: 6px 14px;
+            border: 1px solid rgba(191, 191, 191, 0.5);
+        }
+
+        .avantage div {
+            width: 30px;
+            height: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(234, 234, 234);
+            padding: 8px 10px;
+            border-radius: 10px;
+        }
+
+        /* Section Pourquoi Acheter chez nous Fallou */
 
 
         /*Section contact Assane */
-        .section-contact{
-           display: flex;
+        .section-contact {
+            display: flex;
             flex-direction: column;
             margin: auto;
-            width: 80%; 
+            width: 80%;
             margin-top: 50px;
-           
+
         }
-        .content-contact{
+
+        .content-contact {
             display: flex;
             justify-content: space-between;
 
         }
-        .infos{
+
+        .infos {
             width: 47%;
             border-radius: 20px;
             background-color: white;
             padding: 0 15px;
 
         }
-        .btns{
+
+        .btns {
             border: 2px solid;
             background-color: black;
             height: 45px;
@@ -395,7 +448,8 @@
             font-size: 16px;
             font-family: Arial, Helvetica, sans-serif;
         }
-        .formulaire{
+
+        .formulaire {
             width: 47%;
             border-radius: 20px;
             background-color: white;
@@ -403,10 +457,11 @@
             gap: 15px;
             flex-direction: column;
             padding: 0px 15px;
-            
+
 
         }
-        .formu{
+
+        .formu {
             border: 1px solid rgb(188, 188, 188, 0.5);
             width: 95%;
             height: 40px;
@@ -414,7 +469,8 @@
 
 
         }
-        .message{
+
+        .message {
             border: 1px solid rgb(188, 188, 188, 0.5);
             width: 92%;
             height: 150px;
@@ -422,7 +478,8 @@
             padding: 10px;
             text-align: left;
         }
-        .Envoyer{
+
+        .Envoyer {
             border: 2px solid;
             width: 95%;
             height: 40px;
@@ -432,234 +489,262 @@
         }
 
         /* Section contact Assane */
+
     </style>
 </head>
 
 <body>
-    <!-- header Assane -->
-    <header>
-        <div class="contprofil">
-            <div class="profil">ES</div>
-            <div class="electro">
-                <h3>ElectroShop</h3>
-                <span class="span">Electromenager fiable & accessible</span>
-            </div>
-        </div>
-        <div class="menu">
-            <a href="#acceuil">Acceuil</a>
-            <a href="#categorie">Categorie</a>
-            <a href="#produit">Produits</a>
-            <a href="#contact">Contact</a>
-            <a href="#produit"><button class="btn">Voir les offres</button></a>
-        </div>
 
-    </header>
-    <!-- section acceuil Fallou -->
-    <section id="acceuil" class="section-hero">
-        <div class="content-hero">
-            <h1 class="titre-hero">Equipez votre maison avec un électroménager moderne.</h1>
-            <p class="paragraphe">Découvrez une sélection de produits essentiels: réfrigérateurs, machine à laver,
-                micro-ondes, aspirateurs et petits appareils - au meilleur rapport qualité/prix.</p>
-            <div class="content-btn">
-                <a href="#produit" class="btn1">Acheter maintenant</a>
-                <a href="#categorie" class="btn2">Explorer les Catégories</a>
+        <!-- header Assane -->
+        <header>
+            <div class="contprofil">
+                <div class="profil">ES</div>
+                <div class="electro">
+                    <h3>ElectroShop</h3>
+                    <span class="span">Electromenager fiable & accessible</span>
+                </div>
             </div>
-        </div>
-        <div class="content-img">
-            <div class="badge">Promo de la semaine</div>
-            <img src="/IMAGES/image section hero.jpeg" alt="Image secton hero" class="img-hero">
-            <h3>Pack cuisine essentiel <br>
-                <span>micro-ondes + blender + bouilloires - parfait pour démarrer ou équiper un studio</span>
-            </h3>
-            <div class="contain-carte">
-                <div class="carte">
-                    <h3>-20% <br>
-                        <span>Sur le pack</span>
+            <div class="menu">
+                <a href="#acceuil">Acceuil</a>
+                <a href="#categorie">Categorie</a>
+                <a href="#produit">Produits</a>
+                <a href="#contact">Contact</a>
+                <a href="#produit"><button class="btn">Voir les offres</button></a>
+            </div>
+
+        </header>
+        <main>
+        <!-- section acceuil Fallou -->
+        <section id="acceuil" class="section-hero">
+            <div class="content-hero">
+                <h1 class="titre-hero">Equipez votre maison avec un électroménager moderne.</h1>
+                <p class="paragraphe">Découvrez une sélection de produits essentiels: réfrigérateurs, machine à laver,
+                    micro-ondes, aspirateurs et petits appareils - au meilleur rapport qualité/prix.</p>
+                <div class="content-btn">
+                    <a href="#produit" class="btn1">Acheter maintenant</a>
+                    <a href="#categorie" class="btn2">Explorer les Catégories</a>
+                </div>
+            </div>
+            <div class="content-img">
+                <div class="badge">Promo de la semaine</div>
+                <img src="/IMAGES/image section hero.jpeg" alt="Image secton hero" class="img-hero">
+                <h3>Pack cuisine essentiel <br>
+                    <span>micro-ondes + blender + bouilloires - parfait pour démarrer ou équiper un studio</span>
+                </h3>
+                <div class="contain-carte">
+                    <div class="carte">
+                        <h3>-20% <br>
+                            <span>Sur le pack</span>
+                        </h3>
+                    </div>
+                    <div class="carte">
+                        <h3>48h <br>
+                            <span>Livraison rapide</span>
+                        </h3>
+                    </div>
+                    <div class="carte">
+                        <h3>1 an <br>
+                            <span>Garantie</span>
+                        </h3>
+                    </div>
+                    <div class="carte">
+                        <h3>Support <br>
+                            <span>7j/7</span>
+                        </h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Categorie Assane -->
+        <section id="categorie" class="section-categorie">
+            <h1> Categories <br>
+                <span>Choisissez rapidement ce dont vous avez besoin. Produit pensez pour le confort et
+                    l'efficacite</span>
+            </h1>
+            <div class="content-categorie">
+
+                <div class="cat">
+                    <img src="/IMAGES/micro-onde.png" alt="micro-onde">
+                    <div>Cuisine</div>
+                    <h3>
+                        Micro-ondes & Mixeurs <br>
+                        <span>Pour cuisiner vite et bien</span>
                     </h3>
                 </div>
-                <div class="carte">
-                    <h3>48h <br>
-                        <span>Livraison rapide</span>
+                <div class="cat">
+                    <img src="/IMAGES/refrigerateur.jpg" alt="micro-onde">
+                    <div>Froid</div>
+                    <h3>
+                        Réfrigérateurs <br>
+                        <span>Économie d'énergie</span>
                     </h3>
                 </div>
-                <div class="carte">
-                    <h3>1 an <br>
-                        <span>Garantie</span>
+                <div class="cat">
+                    <img src="/IMAGES/machinelaver.jpg" alt="micro-onde">
+                    <div>Entretien</div>
+                    <h3>
+                        Lave-linge <br>
+                        <span>Silencieux et robustes</span>
                     </h3>
                 </div>
-                <div class="carte">
-                    <h3>Support <br>
-                        <span>7j/7</span>
+                <div class="cat">
+                    <img src="/IMAGES/aspirateur.jpg" alt="micro-onde">
+                    <div>Maison</div>
+                    <h3>
+                        Aspirateurs <br>
+                        <span>Nettoyage facile</span>
                     </h3>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <!-- Section Categorie Assane -->
-    <section id="categorie" class="section-categorie">
-       <h1> Categories <br>
-            <span>Choisissez rapidement ce dont vous avez besoin. Produit pensez pour le confort et l'efficacite</span>
-        </h1> 
-       <div class="content-categorie">
+        </section>
 
-        <div class="cat">
-            <img src="/IMAGES/micro-onde.png" alt="micro-onde">
-            <div >Cuisine</div>
-            <h3>
-                Micro-ondes & Mixeurs <br> 
-                <span>Pour cuisiner vite et bien</span>
-            </h3>
-        </div>
-        <div class="cat">
-            <img src="/IMAGES/refrigerateur.jpg" alt="micro-onde">
-            <div >Froid</div>
-            <h3>
-                Réfrigérateurs <br> 
-                <span>Économie d'énergie</span>
-            </h3>
-        </div>
-        <div class="cat">
-            <img src="/IMAGES/machinelaver.jpg" alt="micro-onde">
-            <div >Entretien</div>
-            <h3>
-                Lave-linge <br> 
-                <span>Silencieux et robustes</span>
-            </h3>
-        </div>
-        <div class="cat">
-            <img src="/IMAGES/aspirateur.jpg" alt="micro-onde">
-            <div >Maison</div>
-            <h3>
-                Aspirateurs <br> 
-                <span>Nettoyage facile</span>
-            </h3>
-        </div>
-       </div> 
-
-    </section>
-
-    <!-- Section Produits Fallou -->
-    <section id="produit" class="section-produit">
-        <h1> Produits populaires <br>
-            <span>Une sélection "best-sellers" avec images. Tu peux modifier les prix et titres comme tu veux.</span>
-        </h1>
-        <div class="content-produit">
-            <div class="carte-produit">
-                <div class="contain-img">
-                    <img src="/IMAGES/refrigerateur.jpg" alt="Image produit">
-                    <div>Best seller</div>
+        <!-- Section Produits Fallou -->
+        <section id="produit" class="section-produit">
+            <h1> Produits populaires <br>
+                <span>Une sélection "best-sellers" avec images. Tu peux modifier les prix et titres comme tu
+                    veux.</span>
+            </h1>
+            <div class="content-produit">
+                <div class="carte-produit">
+                    <div class="contain-img">
+                        <img src="/IMAGES/refrigerateur.jpg" alt="Image produit">
+                        <div>Best seller</div>
+                    </div>
+                    <h3>réfrigérateurs 2portes - 260L <br>
+                        <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
+                    </h3>
+                    <div class="contain-prix">
+                        <h3>249 000 FCFA</h3>
+                        <a href="#">Ajouter</a>
+                    </div>
                 </div>
-                <h3>réfrigérateurs 2portes - 260L <br>
-                    <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
-                </h3>
-                <div class="contain-prix">
-                    <h3>249 000 FCFA</h3>
-                    <a href="#">Ajouter</a>
+                <div class="carte-produit">
+                    <div class="contain-img">
+                        <img src="/IMAGES/machinelaver.jpg" alt="Image produit">
+                        <div>Économie</div>
+                    </div>
+                    <h3>Machine à laver - 8kg <br>
+                        <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
+                    </h3>
+                    <div class="contain-prix">
+                        <h3>150 000 FCFA</h3>
+                        <a href="#">Ajouter</a>
+                    </div>
+                </div>
+                <div class="carte-produit">
+                    <div class="contain-img">
+                        <img src="/IMAGES/microonde.jpg" alt="Image produit">
+                        <div>Promo</div>
+                    </div>
+                    <h3>Micro-ondes - 25L <br>
+                        <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
+                    </h3>
+                    <div class="contain-prix">
+                        <h3>75 000 FCFA</h3>
+                        <a href="#">Ajouter</a>
+                    </div>
+                </div>
+                <div class="carte-produit">
+                    <div class="contain-img">
+                        <img src="/IMAGES/blender.jpg" alt="Image produit">
+                        <div>Nouveau</div>
+                    </div>
+                    <h3>Blender - 600W <br>
+                        <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
+                    </h3>
+                    <div class="contain-prix">
+                        <h3>19 500 FCFA</h3>
+                        <a href="#">Ajouter</a>
+                    </div>
+                </div>
+                <div class="carte-produit">
+                    <div class="contain-img">
+                        <img src="/IMAGES/aspirateur.jpg" alt="Image produit">
+                        <div>Top mode</div>
+                    </div>
+                    <h3>Aspirateur compact <br>
+                        <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
+                    </h3>
+                    <div class="contain-prix">
+                        <h3>40 000 FCFA</h3>
+                        <a href="#">Ajouter</a>
+                    </div>
+                </div>
+                <div class="carte-produit">
+                    <div class="contain-img">
+                        <img src="/IMAGES/bouilloire.jpg" alt="Image produit">
+                        <div>Offre</div>
+                    </div>
+                    <h3>Bouilloire - 1,7L <br>
+                        <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
+                    </h3>
+                    <div class="contain-prix">
+                        <h3>10 000 FCFA</h3>
+                        <a href="#">Ajouter</a>
+                    </div>
                 </div>
             </div>
-            <div class="carte-produit">
-                <div class="contain-img">
-                    <img src="/IMAGES/machinelaver.jpg" alt="Image produit">
-                    <div>Économie</div>
-                </div>
-                <h3>Machine à laver - 8kg <br>
-                    <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
-                </h3>
-                <div class="contain-prix">
-                    <h3>150 000 FCFA</h3>
-                    <a href="#">Ajouter</a>
-                </div>
-            </div>
-            <div class="carte-produit">
-                <div class="contain-img">
-                    <img src="/IMAGES/microonde.jpg" alt="Image produit">
-                    <div>Promo</div>
-                </div>
-                <h3>Micro-ondes - 25L <br>
-                    <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
-                </h3>
-                <div class="contain-prix">
-                    <h3>75 000 FCFA</h3>
-                    <a href="#">Ajouter</a>
-                </div>
-            </div>
-            <div class="carte-produit">
-                <div class="contain-img">
-                    <img src="/IMAGES/blender.jpg" alt="Image produit">
-                    <div>Nouveau</div>
-                </div>
-                <h3>Blender - 600W <br>
-                    <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
-                </h3>
-                <div class="contain-prix">
-                    <h3>19 500 FCFA</h3>
-                    <a href="#">Ajouter</a>
-                </div>
-            </div>
-            <div class="carte-produit">
-                <div class="contain-img">
-                    <img src="/IMAGES/aspirateur.jpg" alt="Image produit">
-                    <div>Top mode</div>
-                </div>
-                <h3>Aspirateur compact <br>
-                    <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
-                </h3>
-                <div class="contain-prix">
-                    <h3>40 000 FCFA</h3>
-                    <a href="#">Ajouter</a>
-                </div>
-            </div>
-            <div class="carte-produit">
-                <div class="contain-img">
-                    <img src="/IMAGES/bouilloire.jpg" alt="Image produit">
-                    <div>Offre</div>
-                </div>
-                <h3>Bouilloire - 1,7L <br>
-                    <span>Grande capacité refroidissement homogène, idéal pour familles et boutiques</span>
-                </h3>
-                <div class="contain-prix">
-                    <h3>10 000 FCFA</h3>
-                    <a href="#">Ajouter</a>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Section Pourquoi Acheter chez nous Assane -->
-    <section>
+        <!-- Section Pourquoi Acheter chez nous Assane -->
+        <section class="section-avantage">
+            <h1> Pourquoi acheter chez nous ? <br>
+                <span>Des avantages simples, service, qualité et sécurité</span>
+            </h1>
+            <div class="contain-avantage">
+                <div class="avantage">
+                    <div><i class="fa-solid fa-motorcycle"></i></div>
+                    <h3> Livraison rapide <br>
+                        <span>Réception sous 24/48h selon votre zone, avec suivi et confirmation.</span>
+                    </h3>
+                </div>
+                <div class="avantage">
+                    <div><i class="fa-solid fa-motorcycle"></i></div>
+                    <h3> Garantie & SAV <br>
+                        <span>Garantie sur les produits et assistance pour l'installation et l'utilisation.</span>
+                    </h3>
+                </div>
+                <div class="avantage">
+                    <div><i class="fa-solid fa-motorcycle"></i></div>
+                    <h3> Paiement sécurisé <br>
+                        <span>Option de Paiement flexible et confirmation de commande instantanée</span>
+                    </h3>
+                </div>
+            </div>
+        </section>
 
-    </section>
-
-    <!-- Section contact Assane -->
-    <section id="contact" class="section-contact"> 
-        <h1> Contact <br>
-            <span>Demander un devis. Une disponiblite ou des infos de livraison</span>
-        </h1>
-        <div class="content-contact">
-            <div class="infos">
-                <h3>Nos informations</h3>
-                <span>📍Dakar , Senegal</span>
-                <br>
-                <span>📞+221 77 000 00 00 </span>
-                <br>
-                <span>📧 contact@electroshop.sn</span>
-                <br><br>
-                <p>Horraires: Lun-Sam  , 9h-19h . Reponse rapide via WhatsApp. </p>
-                <a href="#produit"><button class="btns">Voir les produits</button></a>
+        <!-- Section contact Assane -->
+        <section id="contact" class="section-contact">
+            <h1> Contact <br>
+                <span>Demander un devis. Une disponiblite ou des infos de livraison</span>
+            </h1>
+            <div class="content-contact">
+                <div class="infos">
+                    <h3>Nos informations</h3>
+                    <span>📍Dakar , Senegal</span>
+                    <br>
+                    <span>📞+221 77 000 00 00 </span>
+                    <br>
+                    <span>📧 contact@electroshop.sn</span>
+                    <br><br>
+                    <p>Horraires: Lun-Sam , 9h-19h . Reponse rapide via WhatsApp. </p>
+                    <a href="#produit"><button class="btns">Voir les produits</button></a>
 
 
-            </div>
-            <div class="formulaire">
-                <h3>Envoyer un message</h3>
+                </div>
+                <div class="formulaire">
+                    <h3>Envoyer un message</h3>
                     <input class="formu" type="text" placeholder="Votre Nom">
                     <input class="formu" type="text" placeholder="Telephone">
                     <input class="formu" type="text" placeholder="Email">
                     <textarea class="message" type="text" placeholder="Votre Message"></textarea>
                     <button class="Envoyer">Envoyer</button>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
 </body>
 
