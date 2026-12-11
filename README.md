@@ -26,21 +26,24 @@ Ce document présente la procédure que nous avons suivie pour travailler en éq
 
 ```mermaid
 gitGraph
+    commit id: "Initial"
     branch develop
-    switch develop
+    checkout develop
     commit id: "Squelette du site"
-    switch main
-    merge develop id: "Squelette sur main"
-    switch develop
+    checkout main
+    merge develop
+    checkout develop
     branch fallou
-    switch develop
+    checkout fallou
+    commit id: "Travail de Fallou"
+    checkout develop
     branch assane
-    switch assane
+    checkout assane
     commit id: "Ajout section header"
-    switch develop
-    merge assane id: "PR header"
-    switch fallou
-    merge develop id: "git pull origin develop"
+    checkout develop
+    merge assane
+    checkout fallou
+    merge develop
 ```
 
 ---
