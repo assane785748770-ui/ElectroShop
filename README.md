@@ -28,19 +28,19 @@ Ce document présente la procédure que nous avons suivie pour travailler en éq
 gitGraph
     commit id: "Initial"
     branch develop
-    switch develop
+    checkout develop
     commit id: "Squelette du site"
-    switch main
+    checkout main
     merge develop id: "Squelette sur main"
-    switch develop
+    checkout develop
     branch fallou
-    switch develop
+    checkout develop
     branch assane
-    switch assane
+    checkout assane
     commit id: "Ajout section header"
-    switch develop
+    checkout develop
     merge assane id: "PR header"
-    switch fallou
+    checkout fallou
     merge develop id: "git pull origin develop"
 ```
 
