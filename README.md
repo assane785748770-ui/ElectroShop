@@ -26,6 +26,7 @@ Ce document présente la procédure que nous avons suivie pour travailler en éq
 
 ```mermaid
 gitGraph
+    commit id: "Initial"
     branch develop
     switch develop
     commit id: "Squelette du site"
