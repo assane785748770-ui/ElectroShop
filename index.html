@@ -31,8 +31,9 @@
             left: 0;
             right: 0;
             z-index: 999;
-            background-color: #fff;
+            background-color: rgb(255, 255, 255, 0.7);
             padding: 15px 90px;
+            backdrop-filter: blur(10px);
         }
 
         .contprofil {
@@ -91,6 +92,7 @@
             color: white;
             font-size: 16px;
             font-family: Arial, Helvetica, sans-serif;
+            cursor: pointer;
         }
 
 
@@ -99,7 +101,7 @@
         main{
             display: flex;
             flex-direction: column;
-            gap: 50px;
+            gap: 70px;
         }
 
 
@@ -411,6 +413,10 @@
             border-radius: 10px;
         }
 
+        i{
+            font-size: 20px;
+        }
+
         /* Section Pourquoi Acheter chez nous Fallou */
 
 
@@ -447,6 +453,7 @@
             color: white;
             font-size: 16px;
             font-family: Arial, Helvetica, sans-serif;
+            cursor: pointer;
         }
 
         .formulaire {
@@ -490,6 +497,17 @@
 
         /* Section contact Assane */
 
+        /* Footer Fallou */
+        footer{
+            width: 100%;
+            margin-top: 70px;
+            background-color: #fff;
+            padding: 20px;
+            text-align: center;
+            font-size: 18px;
+            font-family: Calibri;
+        }
+        /* Footer Fallou */
     </style>
 </head>
 
@@ -701,13 +719,13 @@
                     </h3>
                 </div>
                 <div class="avantage">
-                    <div><i class="fa-solid fa-motorcycle"></i></div>
+                    <div><i class="fa-solid fa-bridge-circle-check"></i></div>
                     <h3> Garantie & SAV <br>
                         <span>Garantie sur les produits et assistance pour l'installation et l'utilisation.</span>
                     </h3>
                 </div>
                 <div class="avantage">
-                    <div><i class="fa-solid fa-motorcycle"></i></div>
+                    <div><i class="fa-regular fa-credit-card"></i></div>
                     <h3> Paiement sécurisé <br>
                         <span>Option de Paiement flexible et confirmation de commande instantanée</span>
                     </h3>
@@ -745,6 +763,10 @@
             </div>
         </section>
     </main>
+    <!-- Footer Fallou -->
+     <footer>
+        &copy; ElectroShop 2026 - Tous droits réservés 
+     </footer>
 
 </body>
 
